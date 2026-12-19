@@ -5,6 +5,6 @@ const {copyFile} = require('fs/promises');
 task('build:icons', copyIcons);
 
 async function copyIcons() {
-	await copyFile('nodes/Tadween/tadween.svg', 'dist/nodes/Tadween/tadween.svg');
+	await copyFile('nodes/Tidlly/tidlly.svg', 'dist/nodes/Tidlly/tidlly.svg');
 	return copyFile('pnpm-lock.yaml', 'dist/pnpm-lock.yaml');
 }

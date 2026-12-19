@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.tadween",
+	"node": "n8n-nodes-base.tidlly",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Social Media", "Scheduling"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://tadween.app/ai-agent"
+				"url": "https://tidlly.com/ai-agent"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://tadween.app/ai-agent"
+				"url": "https://tidlly.com/ai-agent"
 			}
 		]
 	}

@@ -7,26 +7,26 @@ import {
 	NodeOperationError,
 } from 'n8n-workflow';
 import { NodeConnectionType } from 'n8n-workflow';
-import { tadweenApiRequest } from './GenericFunctions';
+import { tidllyApiRequest } from './GenericFunctions';
 
-export class Tadween implements INodeType {
+export class Tidlly implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'Tadween',
-		name: 'tadween',
+		displayName: 'Tidlly',
+		name: 'tidlly',
 		// eslint-disable-next-line n8n-nodes-base/node-class-description-icon-not-svg
-		icon: 'file:tadween.svg',
+		icon: 'file:tidlly.svg',
 		group: ['output'],
 		version: 1,
 		subtitle: '={{$parameter["operation"]}}',
-		description: 'Consume Tadween API',
+		description: 'Consume Tidlly API',
 		defaults: {
-			name: 'Tadween',
+			name: 'Tidlly',
 		},
 		inputs: [NodeConnectionType.Main],
 		outputs: [NodeConnectionType.Main],
 		credentials: [
 			{
-				name: 'tadweenApi',
+				name: 'tidllyApi',
 				required: true,
 			},
 		],
@@ -40,8 +40,8 @@ export class Tadween implements INodeType {
 					{
 						name: 'Create Post',
 						value: 'createPost',
-						description: 'Schedule a post to Tadween',
-						action: 'Schedule a post to tadween',
+						description: 'Schedule a post to Tidlly',
+						action: 'Schedule a post to tidlly',
 					},
 					{
 						name: 'Delete Post',
@@ -70,8 +70,8 @@ export class Tadween implements INodeType {
 					{
 						name: 'Upload File',
 						value: 'uploadFile',
-						description: 'Upload a file to Tadween',
-						action: 'Upload a file to tadween',
+						description: 'Upload a file to Tidlly',
+						action: 'Upload a file to tidlly',
 					},
 					{
 						name: 'Video Function',
@@ -347,7 +347,7 @@ export class Tadween implements INodeType {
 								default: '',
 								required: true,
 								description:
-									'ID of the channel (you can get from the get channels operation or from the Tadween UI)',
+									'ID of the channel (you can get from the get channels operation or from the Tidlly UI)',
 							},
 							{
 								displayName: 'Group',
@@ -703,7 +703,7 @@ export class Tadween implements INodeType {
 						posts,
 					};
 
-					responseData = await tadweenApiRequest.call(this, 'POST', '/posts', body);
+					responseData = await tidllyApiRequest.call(this, 'POST', '/posts', body);
 				}
 
 				if (operation === 'getPosts') {
@@ -717,7 +717,7 @@ export class Tadween implements INodeType {
 						...(customer && { customer }),
 					};
 
-					responseData = await tadweenApiRequest.call(this, 'GET', '/posts', {}, query);
+					responseData = await tidllyApiRequest.call(this, 'GET', '/posts', {}, query);
 				}
 
 				if (operation === 'uploadFile') {
@@ -740,16 +740,16 @@ export class Tadween implements INodeType {
 
 					const formData = new FormData();
 					formData.append('file', blob, binaryData.fileName);
-					responseData = await tadweenApiRequest.call(this, 'POST', '/upload', formData);
+					responseData = await tidllyApiRequest.call(this, 'POST', '/upload', formData);
 				}
 
 				if (operation === 'getIntegrations') {
-					responseData = await tadweenApiRequest.call(this, 'GET', '/integrations');
+					responseData = await tidllyApiRequest.call(this, 'GET', '/integrations');
 				}
 
 				if (operation === 'deletePost') {
 					const postId = this.getNodeParameter('postId', i) as string;
-					responseData = await tadweenApiRequest.call(this, 'DELETE', `/posts/${postId}`);
+					responseData = await tidllyApiRequest.call(this, 'DELETE', `/posts/${postId}`);
 				}
 
 				if (operation === 'generateVideo') {
@@ -775,7 +775,7 @@ export class Tadween implements INodeType {
 						});
 					}
 
-					responseData = await tadweenApiRequest.call(this, 'POST', '/generate-video', body);
+					responseData = await tidllyApiRequest.call(this, 'POST', '/generate-video', body);
 				}
 
 				if (operation === 'videoFunction') {
@@ -802,7 +802,7 @@ export class Tadween implements INodeType {
 						});
 					}
 
-					responseData = await tadweenApiRequest.call(this, 'POST', '/video/function', body);
+					responseData = await tidllyApiRequest.call(this, 'POST', '/video/function', body);
 				}
 
 				const executionData = this.helpers.constructExecutionMetaData(

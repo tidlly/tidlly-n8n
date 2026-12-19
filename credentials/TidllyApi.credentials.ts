@@ -5,10 +5,10 @@ import {
 	INodeProperties,
 } from 'n8n-workflow';
 
-export class TadweenApi implements ICredentialType {
-	name = 'tadweenApi';
-	displayName = 'Tadween API';
-	documentationUrl = 'https://tadween.app/ai-agent';
+export class TidllyApi implements ICredentialType {
+	name = 'tidllyApi';
+	displayName = 'Tidlly API';
+	documentationUrl = 'https://tidlly.com/ai-agent';
 	properties: INodeProperties[] = [
 		{
 			displayName: 'API Key',
@@ -21,7 +21,7 @@ export class TadweenApi implements ICredentialType {
 			displayName: 'Host',
 			name: 'host',
 			type: 'string',
-			default: 'https://studio.tadween.app/api',
+			default: 'https://app.tidlly.com/api',
 		},
 	];
 

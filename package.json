@@ -1,23 +1,23 @@
 {
-  "name": "n8n-nodes-tadween",
+  "name": "n8n-nodes-tidlly",
   "version": "1.0.0",
-  "description": "n8n community node for Tadween, the social media scheduling tool",
+  "description": "n8n community node for Tidlly, the social media scheduling tool",
   "keywords": [
-    "tadween",
+    "tidlly",
     "social media",
     "scheduling tool",
     "social media scheduling tool",
     "n8n-community-node-package"
   ],
   "license": "MIT",
-  "homepage": "https://tadween.app",
+  "homepage": "https://tidlly.com",
   "author": {
     "name": "Xerk LLC",
-    "url": "https://tadween.app"
+    "url": "https://tidlly.com"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/xerk/tadween-n8n.git"
+    "url": "git+https://github.com/tidlly/tidlly-n8n.git"
   },
   "engines": {
     "node": ">=20.15"
@@ -38,10 +38,10 @@
   "n8n": {
     "n8nNodesApiVersion": 1,
     "credentials": [
-      "dist/credentials/TadweenApi.credentials.js"
+      "dist/credentials/TidllyApi.credentials.js"
     ],
     "nodes": [
-      "dist/nodes/Tadween/Tadween.node.js"
+      "dist/nodes/Tidlly/Tidlly.node.js"
     ]
   },
   "devDependencies": {
@@ -59,6 +59,6 @@
     "Nevo David (original n8n-nodes-postiz, https://github.com/gitroomhq/postiz-n8n)"
   ],
   "bugs": {
-    "url": "https://github.com/xerk/tadween-n8n/issues"
+    "url": "https://github.com/tidlly/tidlly-n8n/issues"
   }
 }
