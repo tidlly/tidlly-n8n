@@ -1,6 +1,6 @@
 name: Publish to npm
 
-# Publishes n8n-nodes-tadween to npm with provenance (n8n asks community
+# Publishes n8n-nodes-tidlly to npm with provenance (n8n asks community
 # nodes to be published from GitHub Actions with provenance to be verified).
 #
 #   - Push a tag `v1.0.1` (must match `version` in package.json), or

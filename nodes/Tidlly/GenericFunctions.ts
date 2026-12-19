@@ -10,7 +10,7 @@ import type {
 } from 'n8n-workflow';
 import { NodeApiError } from 'n8n-workflow';
 
-export async function tadweenApiRequest(
+export async function tidllyApiRequest(
 	this: IExecuteFunctions | IWebhookFunctions | IHookFunctions | ILoadOptionsFunctions,
 	method: IHttpRequestMethods,
 	resource: string,
@@ -19,7 +19,7 @@ export async function tadweenApiRequest(
 	query: IDataObject = {},
 	option: IDataObject = {},
 ): Promise<any> {
-	const credentials = await this.getCredentials('tadweenApi');
+	const credentials = await this.getCredentials('tidllyApi');
 
 	let options: IHttpRequestOptions = {
 		baseURL: credentials.host + '/public/v1' as string,
@@ -35,7 +35,7 @@ export async function tadweenApiRequest(
 	
 	options = Object.assign({}, options, option);
 	try {
-		return await this.helpers.httpRequestWithAuthentication.call(this, 'tadweenApi', options);
+		return await this.helpers.httpRequestWithAuthentication.call(this, 'tidllyApi', options);
 	} catch (error) {
 		throw new NodeApiError(this.getNode(), error as JsonObject);
 	}

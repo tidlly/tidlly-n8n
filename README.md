@@ -1,7 +1,5 @@
 # Introduction
-[Tidlly](https://tidlly.com) (formerly Tadween) is a powerful social media scheduling tool that allows you to manage your social media accounts efficiently.
-
-The npm package is still called `n8n-nodes-tadween`, and the node and credential keep their internal names, so existing workflows and saved credentials keep working.
+[Tidlly](https://tidlly.com) is a powerful social media scheduling tool that allows you to manage your social media accounts efficiently.
 
 You can use n8n to automate your workflow and post to multiple social media platforms at once.
 
@@ -14,7 +12,7 @@ Tidlly supports: X, LinkedIn, BlueSky, Instagram, Facebook, TikTok, YouTube, Pin
 
 ## Credentials
 
-- **Host:** `https://app.tidlly.com/api` (the default). Credentials saved with `https://studio.tadween.app/api` keep working. A self-hosted instance uses its backend URL, which usually ends with `/api` (for example `https://yourdomain.com/api`). Don't add `/public/v1`.
+- **Host:** `https://app.tidlly.com/api` (the default). A self-hosted instance uses its backend URL, which usually ends with `/api` (for example `https://yourdomain.com/api`). Don't add `/public/v1`.
 - **API Key:** Tidlly → Settings → API & MCP. Paste it as it is, without "Bearer".
 
 n8n tests the connection when you save (`GET /public/v1/is-connected`).
@@ -28,7 +26,7 @@ Alternatively, call the public API directly (`{Host}/public/v1/...` with the key
 - Click on settings
 - Click on Community Nodes
 - Click on Install
-- Add "n8n-nodes-tadween" to "npm Package Name"
+- Add "n8n-nodes-tidlly" to "npm Package Name"
 - Click on Install
 
 
@@ -44,7 +42,7 @@ npm init -y
 
 Then install the Tidlly node package:
 ```
-npm install n8n-nodes-tadween
+npm install n8n-nodes-tidlly
 ```
 
 ## For docker users (manual installation)
@@ -56,7 +54,7 @@ npm init -y
 
 install the Tidlly node package:
 ```bash
-npm install n8n-nodes-tadween
+npm install n8n-nodes-tidlly
 ```
 
 When you run the n8n docker container, mount the custom nodes folder to the container:
