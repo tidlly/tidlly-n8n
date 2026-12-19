@@ -11,16 +11,16 @@ import { tadweenApiRequest } from './GenericFunctions';
 
 export class Tadween implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'Tadween',
+		displayName: 'Tidlly',
 		name: 'tadween',
 		// eslint-disable-next-line n8n-nodes-base/node-class-description-icon-not-svg
 		icon: 'file:tadween.svg',
 		group: ['output'],
 		version: 1,
 		subtitle: '={{$parameter["operation"]}}',
-		description: 'Consume Tadween API',
+		description: 'Consume Tidlly API',
 		defaults: {
-			name: 'Tadween',
+			name: 'Tidlly',
 		},
 		inputs: [NodeConnectionType.Main],
 		outputs: [NodeConnectionType.Main],
@@ -40,8 +40,8 @@ export class Tadween implements INodeType {
 					{
 						name: 'Create Post',
 						value: 'createPost',
-						description: 'Schedule a post to Tadween',
-						action: 'Schedule a post to tadween',
+						description: 'Schedule a post to Tidlly',
+						action: 'Schedule a post to tidlly',
 					},
 					{
 						name: 'Delete Post',
@@ -70,8 +70,8 @@ export class Tadween implements INodeType {
 					{
 						name: 'Upload File',
 						value: 'uploadFile',
-						description: 'Upload a file to Tadween',
-						action: 'Upload a file to tadween',
+						description: 'Upload a file to Tidlly',
+						action: 'Upload a file to tidlly',
 					},
 					{
 						name: 'Video Function',
@@ -347,7 +347,7 @@ export class Tadween implements INodeType {
 								default: '',
 								required: true,
 								description:
-									'ID of the channel (you can get from the get channels operation or from the Tadween UI)',
+									'ID of the channel (you can get from the get channels operation or from the Tidlly UI)',
 							},
 							{
 								displayName: 'Group',

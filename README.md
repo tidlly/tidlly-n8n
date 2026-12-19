@@ -1,23 +1,25 @@
 # Introduction
-[Tadween](https://tadween.app) is a powerful social media scheduling tool that allows you to manage your social media accounts efficiently.
+[Tidlly](https://tidlly.com) (formerly Tadween) is a powerful social media scheduling tool that allows you to manage your social media accounts efficiently.
+
+The npm package is still called `n8n-nodes-tadween`, and the node and credential keep their internal names, so existing workflows and saved credentials keep working.
 
 You can use n8n to automate your workflow and post to multiple social media platforms at once.
 
-Use it with [Tadween](https://studio.tadween.app) or a self-hosted instance.
+Use it with [Tidlly](https://app.tidlly.com) or a self-hosted instance.
 For example: Load news from Reddit >> Make it a video with AI >> Post it to your social media accounts.
 
-Tadween supports: X, LinkedIn, BlueSky, Instagram, Facebook, TikTok, YouTube, Pinterest, Dribbble, Telegram, Discord, Slack, Threads, Lemmy, Reddit, Mastodon, Warpcast, Nostr and VK.
+Tidlly supports: X, LinkedIn, BlueSky, Instagram, Facebook, TikTok, YouTube, Pinterest, Dribbble, Telegram, Discord, Slack, Threads, Lemmy, Reddit, Mastodon, Warpcast, Nostr and VK.
 
 ---
 
 ## Credentials
 
-- **Host:** `https://studio.tadween.app/api` (the default). A self-hosted instance uses its backend URL, which usually ends with `/api` (for example `https://yourdomain.com/api`). Don't add `/public/v1`.
-- **API Key:** Tadween → Settings → API & MCP. Paste it as it is, without "Bearer".
+- **Host:** `https://app.tidlly.com/api` (the default). Credentials saved with `https://studio.tadween.app/api` keep working. A self-hosted instance uses its backend URL, which usually ends with `/api` (for example `https://yourdomain.com/api`). Don't add `/public/v1`.
+- **API Key:** Tidlly → Settings → API & MCP. Paste it as it is, without "Bearer".
 
 n8n tests the connection when you save (`GET /public/v1/is-connected`).
 
-Alternatively, call the public API directly (`{Host}/public/v1/...` with the key in the `Authorization` header), or connect an n8n AI Agent to the Tadween MCP server: see [tadween.app/ai-agent](https://tadween.app/ai-agent).
+Alternatively, call the public API directly (`{Host}/public/v1/...` with the key in the `Authorization` header), or connect an n8n AI Agent to the Tidlly MCP server: see [tidlly.com/ai-agent](https://tidlly.com/ai-agent).
 
 ---
 
@@ -40,7 +42,7 @@ mkdir -p ~/.n8n/custom
 npm init -y
 ```
 
-Then install the Tadween node package:
+Then install the Tidlly node package:
 ```
 npm install n8n-nodes-tadween
 ```
@@ -52,7 +54,7 @@ mkdir -p ~/n8n-custom-nodes
 npm init -y
 ```
 
-install the Tadween node package:
+install the Tidlly node package:
 ```bash
 npm install n8n-nodes-tadween
 ```
